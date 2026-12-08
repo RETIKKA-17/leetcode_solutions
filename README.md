@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2119-a-number-after-a-double-reversal](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2119-a-number-after-a-double-reversal) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## String
 |  |
 | ------- |
@@ -318,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Geometry
+|  |
+| ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 <!---LeetCode Topics End-->
