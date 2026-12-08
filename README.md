@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0204-count-primes) |
+| [0292-nim-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0412-fizz-buzz) |
 | [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -328,13 +329,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
