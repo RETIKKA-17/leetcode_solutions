@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0412-fizz-buzz) |
+| [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2119-a-number-after-a-double-reversal](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2119-a-number-after-a-double-reversal) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0044-wildcard-matching) |
 | [0198-house-robber](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0392-is-subsequence) |
+| [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -323,4 +325,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
