@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1688-count-of-matches-in-tournament](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2119-a-number-after-a-double-reversal](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+| [2582-pass-the-pillow](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2582-pass-the-pillow) |
 ## String
 |  |
 | ------- |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1929-concatenation-of-array) |
+| [2582-pass-the-pillow](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/2582-pass-the-pillow) |
 ## Matrix
 |  |
 | ------- |
