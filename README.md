@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0912-sort-an-array) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0412-fizz-buzz) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## String
 |  |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0044-wildcard-matching) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 ## Recursion
 |  |
 | ------- |
