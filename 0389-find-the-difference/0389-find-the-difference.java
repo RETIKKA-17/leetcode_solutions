@@ -1,26 +1,26 @@
+import java.util.*;
+
 class Solution {
     public char findTheDifference(String s, String t) {
-        HashMap<Character,Integer> map = new HashMap<>();
-        for(int i=0;i<s.length();i++)
+    int[]freq= new int [26];
+    char ch;
+    for(int i=0;i<s.length();i++)
+    {
+        ch = s.charAt(i);
+        freq[ch-'a']++;
+    }
+    for(int i=0;i<t.length();i++)
+    {
+        ch = t.charAt(i);
+        freq[ch-'a']--;
+    }
+    for(int i=0;i<26;i++)
+    {
+        if(freq[i]!=0)
         {
-            char ch =s.charAt(i);
-            map.put(ch,map.getOrDefault(ch,0)+1);
+             return (char)(i + 'a');
         }
-        for(int j=0;j<t.length();j++)
-        {
-           char ch = t.charAt(j);
-           if(!map.containsKey(ch))
-           {
-              return ch;
-           }
-           map.put(ch,map.get(ch)-1);
-           if(map.get(ch)==0)
-           {
-             map.remove (ch);
-           }
-        }
-        
-        
+    }
     return ' ';
     }
 }
