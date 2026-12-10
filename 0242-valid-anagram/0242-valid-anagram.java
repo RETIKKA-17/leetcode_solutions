@@ -7,13 +7,9 @@ class Solution {
         int[]freq = new int[26];
         for(int i=0;i<s.length();i++)
         {
-            char ch = s.charAt(i);
-            freq[ch-'a']++;
-        }
-        for(int i=0;i<t.length();i++)
-        {
-            char ch = t.charAt(i);
-            freq[ch-'a']--;
+            
+            freq[s.charAt(i)-'a']++;
+            freq[t.charAt(i)-'a']--;
         }
         for(int i=0;i<26;i++)
         {
