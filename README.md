@@ -296,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0044-wildcard-matching) |
+| [0206-reverse-linked-list](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0206-reverse-linked-list) |
 ## Stack
 |  |
 | ------- |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0206-reverse-linked-list](https://github.com/RETIKKA-17/leetcode_solutions/tree/master/0206-reverse-linked-list) |
 ## Geometry
 |  |
 | ------- |
